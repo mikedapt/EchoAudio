@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101010"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="195dp"
+        app:srcCompat="@drawable/echoaudio_logo" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="match_parent"
+        android:layout_height="39dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="195dp"
+        app:srcCompat="@drawable/record_audio" />
+
+    <Button
+        android:id="@+id/btnStartRecord"
+        android:layout_width="130dp"
+        android:layout_height="52dp"
+        android:layout_below="@+id/imageView3"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/record_button" />
+
+    <Button
+        android:id="@+id/btnStopRecord"
+        android:layout_width="130dp"
+        android:layout_height="52dp"
+        android:layout_below="@+id/btnStartRecord"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/stop_button" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="308dp"
+        android:layout_height="44dp"
+        android:layout_below="@+id/btnStopRecord"
+        android:layout_centerHorizontal="true"
+        app:srcCompat="@drawable/play_record" />
+
+    <Button
+        android:id="@+id/btnPlay"
+        android:layout_width="131dp"
+        android:layout_height="48dp"
+        android:layout_below="@+id/imageView4"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/play_button" />
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="131dp"
+        android:layout_height="52dp"
+        android:layout_below="@+id/btnPlay"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/stop_button" />
+
+</RelativeLayout>
